@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<fournisseurs>
+  <fournisseur id="30bdc942-26a5-4354-98d1-0de1a0aeb72c">
+    <Nom>Power pc</Nom>
+    <contact>0322112304</contact>
+    <Reseau_sociau>Power pc(fb)</Reseau_sociau>
+  </fournisseur>
+  <fournisseur id="bf38a0b5-e436-4324-8c85-a0f44bde5dc1">
+    <Nom>Pc upgrad</Nom>
+    <contact>0321208019</contact>
+    <Reseau_sociau>Pc upgrad mada</Reseau_sociau>
+  </fournisseur>
+  <fournisseur id="4435649e-925e-465b-9898-b8718e18ac6c">
+    <Nom>Ekinox Gamos</Nom>
+    <contact>0340440441</contact>
+    <Reseau_sociau>Ekinox Gamos prix cassee</Reseau_sociau>
+  </fournisseur>
+  <fournisseur id="b57df09e-7d87-49f5-a163-f1874384da34">
+    <Nom>Ami Informatiques</Nom>
+    <contact>0330330313</contact>
+    <Reseau_sociau>Ami</Reseau_sociau>
+  </fournisseur>
+  <fournisseur id="1695b2be-ba80-404d-8e1f-dae56aacf99a">
+    <Nom>test</Nom>
+    <contact>0341608088</contact>
+    <Reseau_sociau>ttttt</Reseau_sociau>
+  </fournisseur>
+</fournisseurs>

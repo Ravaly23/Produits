@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<produits>
+  <produit id="69aa73c5-ee0d-4825-aa7b-6a43a068cf0d" idFournisseur="bf38a0b5-e436-4324-8c85-a0f44bde5dc1">
+    <nom>Rx580</nom>
+    <categorie>Cartes Graphiques</categorie>
+    <quantite>20</quantite>
+    <prix>500000</prix>
+    <date_ajout>2025-01-18 13:48:28</date_ajout>
+  </produit>
+  <produit id="bdd4ed1a-eb93-4cb3-bc95-a69c94ab496a" idFournisseur="bf38a0b5-e436-4324-8c85-a0f44bde5dc1">
+    <nom>Rx5700</nom>
+    <categorie>Cartes Graphiques</categorie>
+    <quantite>15</quantite>
+    <prix>1000000</prix>
+    <date_ajout>2025-01-18 14:04:02</date_ajout>
+  </produit>
+  <produit id="5feedc22-be38-4fc4-bcba-758ef365d35b" idFournisseur="bf38a0b5-e436-4324-8c85-a0f44bde5dc1">
+    <nom>RTX 2060</nom>
+    <categorie>Cartes Graphiques</categorie>
+    <quantite>5</quantite>
+    <prix>800000</prix>
+    <date_ajout>2025-01-18 14:11:16</date_ajout>
+  </produit>
+  <produit id="3283aa15-a7f7-4c28-8bc4-2260762d8749" idFournisseur="4435649e-925e-465b-9898-b8718e18ac6c">
+    <nom>Asus B-85</nom>
+    <categorie>Cartes Meres</categorie>
+    <quantite>30</quantite>
+    <prix>125000</prix>
+    <date_ajout>2025-02-18 14:12:52</date_ajout>
+  </produit>
+  <produit id="bc9aaec2-4e8b-40e5-be10-98a2b62ef3f7" idFournisseur="30bdc942-26a5-4354-98d1-0de1a0aeb72c">
+    <nom>PCFG 600w gold 80+</nom>
+    <categorie>Alimentations</categorie>
+    <quantite>7</quantite>
+    <prix>145000</prix>
+    <date_ajout>2025-03-18 14:14:35</date_ajout>
+  </produit>
+  <produit id="8c539066-b6b2-4b7e-8b8e-3dd0f8d97e8a" idFournisseur="30bdc942-26a5-4354-98d1-0de1a0aeb72c">
+    <nom>Coolor Master 4 cuivre</nom>
+    <categorie>Ventirad</categorie>
+    <quantite>15</quantite>
+    <prix>100000</prix>
+    <date_ajout>2025-03-18 14:15:17</date_ajout>
+  </produit>
+  <produit id="d7047714-6501-41e9-89b6-d17db08a74e1" idFournisseur="4435649e-925e-465b-9898-b8718e18ac6c">
+    <nom>8gb DDR3(portable)</nom>
+    <categorie>RAM</categorie>
+    <quantite>4</quantite>
+    <prix>60000</prix>
+    <date_ajout>2025-04-18 14:36:47</date_ajout>
+  </produit>
+  <produit id="45b9213c-955a-42aa-b8e1-11e9c80f70a0" idFournisseur="4435649e-925e-465b-9898-b8718e18ac6c">
+    <nom>8gb DDR3(bureau)</nom>
+    <categorie>RAM</categorie>
+    <quantite>8</quantite>
+    <prix>60000</prix>
+    <date_ajout>2025-04-18 14:37:01</date_ajout>
+  </produit>
+  <produit id="a83cc2cf-74e1-40a6-b9dd-a456c0f3b683" idFournisseur="30bdc942-26a5-4354-98d1-0de1a0aeb72c">
+    <nom>8gb DDR4(bureau)</nom>
+    <categorie>RAM</categorie>
+    <quantite>8</quantite>
+    <prix>70000</prix>
+    <date_ajout>2025-04-18 14:37:22</date_ajout>
+  </produit>
+  <produit id="6f3f96f4-a652-4819-9456-8360078183b9" idFournisseur="30bdc942-26a5-4354-98d1-0de1a0aeb72c">
+    <nom>8gb DDR4(portable)</nom>
+    <categorie>RAM</categorie>
+    <quantite>8</quantite>
+    <prix>80000</prix>
+    <date_ajout>2025-05-18 14:37:38</date_ajout>
+  </produit>
+  <produit id="e263db2a-706c-4095-ae98-0158359909ed" idFournisseur="bf38a0b5-e436-4324-8c85-a0f44bde5dc1">
+    <nom>RTX 4090</nom>
+    <categorie>Cartes Graphiques</categorie>
+    <quantite>2</quantite>
+    <prix>10000000</prix>
+    <date_ajout>2025-05-18 13:48:28</date_ajout>
+  </produit>
+  <produit id="d53cd576-d3ce-4ec0-9469-fd99afecf914" idFournisseur="bf38a0b5-e436-4324-8c85-a0f44bde5dc1">
+    <nom>RTX 4060</nom>
+    <categorie>Cartes Graphiques</categorie>
+    <quantite>2</quantite>
+    <prix>7000000</prix>
+    <date_ajout>2025-06-18 13:48:28</date_ajout>
+  </produit>
+  <produit id="b41df4df-d7e4-4b89-aafb-7e204d0127cf" idFournisseur="bf38a0b5-e436-4324-8c85-a0f44bde5dc1">
+    <nom>GTX 1660 super</nom>
+    <categorie>Cartes Graphiques</categorie>
+    <quantite>9</quantite>
+    <prix>800000</prix>
+    <date_ajout>2025-06-18 13:48:28</date_ajout>
+  </produit>
+  <produit id="68611453-5d77-4766-a0d8-51211ba23708" idFournisseur="30bdc942-26a5-4354-98d1-0de1a0aeb72c">
+    <nom>Controller PS3</nom>
+    <categorie>Manette</categorie>
+    <quantite>100</quantite>
+    <prix>30000</prix>
+    <date_ajout>2025-07-18 13:48:28</date_ajout>
+  </produit>
+  <produit id="a9f9cbe1-aba0-4d6d-b2b9-9792afb19a3f" idFournisseur="bf38a0b5-e436-4324-8c85-a0f44bde5dc1">
+    <nom>Controller PS4</nom>
+    <categorie>Manette</categorie>
+    <quantite>50</quantite>
+    <prix>80000</prix>
+    <date_ajout>2025-07-18 13:48:28</date_ajout>
+  </produit>
+  <produit id="fed6d53e-cd50-4526-b4bd-236a4ab72475" idFournisseur="bf38a0b5-e436-4324-8c85-a0f44bde5dc1">
+    <nom>Controller X360(sans fil)</nom>
+    <categorie>Manette</categorie>
+    <quantite>50</quantite>
+    <prix>80000</prix>
+    <date_ajout>2025-08-18 13:48:28</date_ajout>
+  </produit>
+  <produit id="429c04e7-92ff-4d0f-a234-d40f2e72e26a" idFournisseur="4435649e-925e-465b-9898-b8718e18ac6c">
+    <nom>Controller X360(avec fil)</nom>
+    <categorie>Manette</categorie>
+    <quantite>50</quantite>
+    <prix>50000</prix>
+    <date_ajout>2025-08-18 13:48:28</date_ajout>
+  </produit>
+  <produit id="854b521e-f6f7-4f6c-b0a8-b7ff27bb267e" idFournisseur="b57df09e-7d87-49f5-a163-f1874384da34">
+    <nom>JBL GO ESSENTIELLE</nom>
+    <categorie>Speaker</categorie>
+    <quantite>15</quantite>
+    <prix>100000</prix>
+    <date_ajout>2025-09-18 13:48:28</date_ajout>
+  </produit>
+  <produit id="ee49602f-f2b0-4873-bf87-cb214eab13bd" idFournisseur="b57df09e-7d87-49f5-a163-f1874384da34">
+    <nom>Acer V206HQL</nom>
+    <categorie>Moniteur</categorie>
+    <quantite>5</quantite>
+    <prix>120000</prix>
+    <date_ajout>2025-09-18 13:48:28</date_ajout>
+  </produit>
+  <produit id="91ac8a33-8e35-411c-ad81-aaadf41de853" idFournisseur="b57df09e-7d87-49f5-a163-f1874384da34">
+    <nom>Dell Latitude E6230</nom>
+    <categorie>Ordinateur portable</categorie>
+    <quantite>10</quantite>
+    <prix>400000</prix>
+    <date_ajout>2025-09-18 13:48:28</date_ajout>
+  </produit>
+  <produit id="b824fb1a-5088-417d-8f27-e77d6f91b391" idFournisseur="b57df09e-7d87-49f5-a163-f1874384da34">
+    <nom>HDMI to VGA</nom>
+    <categorie>Adapteur</categorie>
+    <quantite>40</quantite>
+    <prix>15000</prix>
+    <date_ajout>2025-09-18 13:48:28</date_ajout>
+  </produit>
+  <produit id="d8bcd882-e8c6-4ce1-ba4e-8cb99ce016ea" idFournisseur="b57df09e-7d87-49f5-a163-f1874384da34">
+    <nom>HDMI to DP</nom>
+    <categorie>Adapteur</categorie>
+    <quantite>40</quantite>
+    <prix>15000</prix>
+    <date_ajout>2025-10-18 13:48:28</date_ajout>
+  </produit>
+  <produit id="191e3928-517b-4a35-8573-13ad0ebd819b" idFournisseur="bf38a0b5-e436-4324-8c85-a0f44bde5dc1">
+    <nom>GTX 1080ti</nom>
+    <categorie>Cartes Graphiques</categorie>
+    <quantite>5</quantite>
+    <prix>1200000</prix>
+    <date_ajout>2025-10-18 13:48:28</date_ajout>
+  </produit>
+  <produit id="29ff7735-8554-4c3d-96b1-62c905742539" idFournisseur="b57df09e-7d87-49f5-a163-f1874384da34">
+    <nom>testes</nom>
+    <categorie>test</categorie>
+    <quantite>14</quantite>
+    <prix>1000</prix>
+    <date_ajout>2025-11-10 21:41:10</date_ajout>
+  </produit>
+</produits>
